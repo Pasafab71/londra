@@ -1,5 +1,5 @@
 // __VERSIONE__ e __FILE__ sono riempiti dalla build
-const APP = 'app-78f6120298', FILE = ["./","./app.css","./app.js","./archivo-500.woff2","./archivo-700.woff2","./icona-180.png","./icona-192.png","./icona-512.png","./manifest.webmanifest","./maplibre-worker.mjs","./pdf.min.mjs","./pdf.worker.min.mjs","./vie.json"];
+const APP = 'app-37611b8858', FILE = ["./","./app.css","./app.js","./archivo-500.woff2","./archivo-700.woff2","./icona-180.png","./icona-192.png","./icona-512.png","./manifest.webmanifest","./maplibre-worker.mjs","./pdf.min.mjs","./pdf.worker.min.mjs","./vie.json"];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(APP);
   await Promise.all(FILE.map(async f => { const r = await fetch(f, { cache: 'reload' }); if (!r.ok) throw new Error(f); await c.put(f, r); }));
