@@ -126,3 +126,6 @@ section>h2{font-size:22px}
 @media(max-width:359px){.schede{grid-template-columns:1fr}}
 .riquadro.vuoto{height:60px;background:repeating-linear-gradient(90deg,transparent 0 28px,#0a4a2f 28px 30px),repeating-linear-gradient(#0F6B45 0 13px,#0a4a2f 13px 15px)}
 .schede .corpo small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+.ordina{display:flex;align-items:center;gap:4px;font-size:14px;overflow-x:auto;margin-top:4px}.ordina span{color:var(--grigio,#5b6168)}.ordina button{border:0;background:none;min-height:44px;padding:0 8px;white-space:nowrap;font-size:14px}.ordina [aria-pressed=true]{font-weight:700;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--linea)}
+.luoghi small.avviso{color:#B01A16;font-weight:600}.luoghi .km{font-weight:600;color:var(--ink)}
+.segno.salvato{background:#9B0056}
