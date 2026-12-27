@@ -137,3 +137,4 @@ section>h2{font-size:22px}
 .banco{display:inline-block;width:20px;height:20px;margin:0 6px 0 -4px;vertical-align:-5px;border-radius:10px 10px 4px 4px;background:#00703C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M4 3h16l2 6a2.600 2.600 0 0 1-5 .8 2.600 2.600 0 0 1-5 0 2.600 2.600 0 0 1-5 0A2.600 2.600 0 0 1 2 9zM4 13h2v3h12v-3h2v8H4z'/%3E%3C/svg%3E") center/14px no-repeat}
 .giorni-m{display:grid;grid-template-columns:1fr 1fr;gap:2px 12px;font-size:14.5px;margin:3px 0}.giorni-m .no{color:#B01A16}.giorni-m em{grid-column:1/-1;font-style:normal;color:var(--mute);font-size:14px}
 .segno.mercato.chiuso{background-color:#767b80;opacity:.85}
+.segno.mio{z-index:1}
